@@ -1,8 +1,8 @@
 {
- "key": "8517517d",
- "stars": 12,
- "contributions": 351,
- "repos": 17,
+ "key": "df49635a",
+ "stars": 13,
+ "contributions": 354,
+ "repos": 18,
  "followers": 1,
  "languages": [
   [
@@ -14,12 +14,12 @@
    1206512
   ],
   [
-   "CSS",
-   1178861
+   "Rust",
+   1183592
   ],
   [
-   "Rust",
-   1072540
+   "CSS",
+   1178861
   ],
   [
    "TypeScript",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 3,
     "day": 29,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 5
  },
  "pins": [
@@ -199,6 +199,15 @@
    "text": "High-Precision Integer Relation & Hypergeometric Constant Discovery Engine in Pure Rust.",
    "fork": false,
    "stars": 2,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "tray-volume-mixer",
+   "url": "https://github.com/tetoverse/tray-volume-mixer",
+   "text": "Ultra-lightweight Rust Windows system tray per-app volume mixer with global hotkeys, logarithmic volume curve, and minimalist OSD",
+   "fork": false,
+   "stars": 1,
    "language": "Rust",
    "topics": []
   },
