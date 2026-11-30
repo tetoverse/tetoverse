@@ -1,5 +1,5 @@
 {
- "key": "df49635a",
+ "key": "f593e170",
  "stars": 13,
  "contributions": 354,
  "repos": 18,
@@ -113,9 +113,13 @@
    {
     "c": 3,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
