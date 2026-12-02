@@ -1,13 +1,13 @@
 {
- "key": "dd903c94",
- "stars": 13,
- "contributions": 354,
- "repos": 18,
+ "key": "18868689",
+ "stars": 14,
+ "contributions": 400,
+ "repos": 19,
  "followers": 1,
  "languages": [
   [
    "JavaScript",
-   4208129
+   4223922
   ],
   [
    "HTML",
@@ -22,16 +22,16 @@
    1178861
   ],
   [
+   "Java",
+   522740
+  ],
+  [
    "TypeScript",
    395724
   ],
   [
    "TeX",
    121781
-  ],
-  [
-   "Python",
-   3599
   ]
  ],
  "days": [
@@ -111,21 +111,25 @@
   ],
   [
    {
-    "c": 3,
+    "c": 43,
     "day": 29,
     "today": false
    },
    {
-    "c": 0,
+    "c": 6,
     "day": 30,
     "today": false
    },
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
@@ -155,21 +159,21 @@
    "topics": []
   },
   {
-   "name": "hang-trace",
-   "url": "https://github.com/tetoverse/hang-trace",
-   "text": "Zero-dependency utility to detect hanging/dangling Promises during development with exact caller file and line numbers.",
-   "fork": false,
-   "stars": 2,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
    "name": "register-the-dev.xyz",
    "url": "https://github.com/tetoverse/register-the-dev.xyz",
    "text": "Claim your free the-dev.xyz subdomain",
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "hype",
+   "url": "https://github.com/tetoverse/hype",
+   "text": "hype - Minecraft Fabric 1.21.1 interactive TikTok Live mod",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
    "topics": []
   }
  ],
@@ -208,6 +212,15 @@
    "fork": false,
    "stars": 2,
    "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "hype",
+   "url": "https://github.com/tetoverse/hype",
+   "text": "hype - Minecraft Fabric 1.21.1 interactive TikTok Live mod",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
    "topics": []
   },
   {
