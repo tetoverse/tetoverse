@@ -1,5 +1,5 @@
 {
- "key": "aed26124",
+ "key": "1e3f6108",
  "stars": 14,
  "contributions": 594,
  "repos": 19,
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 84,
-    "day": 15,
-    "today": false
-   },
-   {
-    "c": 42,
-    "day": 16,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 17,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 18,
-    "today": false
-   },
-   {
-    "c": 22,
-    "day": 19,
-    "today": false
-   },
-   {
-    "c": 3,
-    "day": 20,
-    "today": false
-   },
-   {
-    "c": 14,
-    "day": 21,
-    "today": false
-   }
-  ],
   [
    {
     "c": 48,
@@ -143,12 +106,25 @@
    {
     "c": 0,
     "day": 5,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 0,
   "longest": 5
  },
  "pins": [
