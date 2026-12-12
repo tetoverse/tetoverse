@@ -10,9 +10,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/tetoverse/hyper-lll"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hyper-lll-dark.svg"><img src="assets/project-hyper-lll-light.svg" width="49%" alt="hyper-lll"></picture></a>&nbsp;<a href="https://github.com/tetoverse/Raser"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-raser-dark.svg"><img src="assets/project-raser-light.svg" width="49%" alt="Raser"></picture></a>
+<a href="https://github.com/tetoverse/Raser"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-raser-dark.svg"><img src="assets/project-raser-light.svg" width="49%" alt="Raser"></picture></a>&nbsp;<a href="https://github.com/tetoverse/register-the-dev.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-register-the-dev-xyz-dark.svg"><img src="assets/project-register-the-dev-xyz-light.svg" width="49%" alt="register-the-dev.xyz"></picture></a>
 
-<a href="https://github.com/tetoverse/register-the-dev.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-register-the-dev-xyz-dark.svg"><img src="assets/project-register-the-dev-xyz-light.svg" width="49%" alt="register-the-dev.xyz"></picture></a>&nbsp;<a href="https://github.com/tetoverse/hype"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hype-dark.svg"><img src="assets/project-hype-light.svg" width="49%" alt="hype"></picture></a>
+<a href="https://github.com/tetoverse/hype"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hype-dark.svg"><img src="assets/project-hype-light.svg" width="49%" alt="hype"></picture></a>&nbsp;<a href="https://github.com/tetoverse/ranel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ranel-dark.svg"><img src="assets/project-ranel-light.svg" width="49%" alt="ranel"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
