@@ -1,5 +1,5 @@
 {
- "key": "f45298fa",
+ "key": "bb44bda2",
  "stars": 16,
  "contributions": 723,
  "repos": 21,
@@ -159,20 +159,20 @@
    "topics": []
   },
   {
-   "name": "hype",
-   "url": "https://github.com/tetoverse/hype",
-   "text": "hype - Minecraft Fabric 1.21.1 interactive TikTok Live mod",
-   "fork": false,
-   "stars": 1,
-   "language": "Java",
-   "topics": []
-  },
-  {
    "name": "ranel",
    "url": "https://github.com/tetoverse/ranel",
    "text": "",
    "fork": false,
    "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "hyper-lll",
+   "url": "https://github.com/tetoverse/hyper-lll",
+   "text": "High-Precision Integer Relation & Hypergeometric Constant Discovery Engine in Pure Rust.",
+   "fork": false,
+   "stars": 2,
    "language": "Rust",
    "topics": []
   }
