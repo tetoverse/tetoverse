@@ -1,17 +1,17 @@
 {
- "key": "bb44bda2",
+ "key": "92700d1e",
  "stars": 16,
- "contributions": 723,
- "repos": 21,
+ "contributions": 722,
+ "repos": 20,
  "followers": 1,
  "languages": [
   [
    "JavaScript",
-   4259935
+   4248734
   ],
   [
    "Rust",
-   1783238
+   1790352
   ],
   [
    "Java",
@@ -26,12 +26,12 @@
    1178861
   ],
   [
-   "Kotlin",
-   421056
-  ],
-  [
    "TypeScript",
    395724
+  ],
+  [
+   "TeX",
+   121781
   ]
  ],
  "days": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 0,
     "day": 14,
     "today": false
    },
@@ -126,11 +126,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -266,15 +270,6 @@
    "fork": false,
    "stars": 1,
    "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "nocturne",
-   "url": "https://github.com/tetoverse/nocturne",
-   "text": "a",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
    "topics": []
   },
   {
