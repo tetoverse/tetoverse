@@ -1,8 +1,8 @@
 {
- "key": "8dec1460",
+ "key": "8b043449",
  "stars": 17,
- "contributions": 732,
- "repos": 20,
+ "contributions": 736,
+ "repos": 21,
  "followers": 1,
  "languages": [
   [
@@ -11,7 +11,7 @@
   ],
   [
    "Rust",
-   1806825
+   1873610
   ],
   [
    "Java",
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 5,
     "day": 30,
     "today": true
    },
@@ -265,6 +265,15 @@
    "text": "",
    "fork": false,
    "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "prime-video-rpc",
+   "url": "https://github.com/tetoverse/prime-video-rpc",
+   "text": "Lightweight native Windows Discord Rich Presence for Amazon Prime Video (no browser extension)",
+   "fork": false,
+   "stars": 0,
    "language": "Rust",
    "topics": []
   },
